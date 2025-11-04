@@ -81,7 +81,7 @@ Le troisième pipeline permet de lire le fichier vidéo .avi enregistré précé
 
 ## Application Mise en œuvre du premier pipeline
 
-L'exercice d'application implémente le premier pipeline dans un exécutable nommée finalWiemClotilde.exe
+L'exercice d'application implémente le premier pipeline un exécutable Windows en ligne de commande, nommé finalWiemClotilde.cmd
 
 ### Diagramme du Pipeline
 
